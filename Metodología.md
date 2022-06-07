@@ -1,0 +1,1 @@
+Scrum, elegir una de acuerdo al documento de ciclo de vida de software 
