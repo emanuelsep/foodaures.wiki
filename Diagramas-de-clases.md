@@ -1,1 +1,1 @@
-Realizar diagramas 
+![clases](https://github.com/emanuelsep/foodaures/blob/main/diagrama%20foodaures-clases.drawio.png)
