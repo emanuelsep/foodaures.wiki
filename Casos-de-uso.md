@@ -1,1 +1,1 @@
-Realizar diagramas de casos de uso 
+![casos de uso](https://github.com/emanuelsep/foodaures/blob/main/diagrama%20foodaures-casos%20de%20uso.drawio.png)Realizar diagramas de casos de uso 
