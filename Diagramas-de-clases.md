@@ -1,1 +1,1 @@
-![clases](https://github.com/emanuelsep/foodaures/blob/main/diagrama%20foodaures-clases.drawio.png)
+![clases](https://github.com/emanuelsep/foodaures/blob/main/diagrama%20foodaures-clases.drawio%20(1).png)
